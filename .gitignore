@@ -1,0 +1,8 @@
+﻿#gitignore para entornos Windows y labs SOC
+*.log
+*.tmp
+__pycache__/
+.venv/
+venv/
+*.evtx
+*.pcapng
