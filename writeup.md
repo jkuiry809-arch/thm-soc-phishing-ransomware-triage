@@ -9,7 +9,7 @@ Escenario de triaje enfocado en validar cabeceras de correo sospechosas, correla
 1. **Análisis de correo (evidence/sample-phishing.eml):** Discrepancia From vs Return-Path, saltos Received y URLs defangueadas.
 2. **Telemetría y detección (detections/splunk-triage.spl):** Correlación de EventCode (1, 3, 4688) y patrones de ejecución/persistencia.
 3. **Contención y erradicación (
-otas/iocs-and-containment.md):** Aislamiento de host, revocación de sesiones y seguimiento de IOCs sanitizados.
+notas/iocs-and-containment.md):** Aislamiento de host, revocación de sesiones y seguimiento de IOCs sanitizados.
 
 ## Criterios de calidad y ética
 - Sin credenciales, tokens ni hashes reales de incidentes en producción.
