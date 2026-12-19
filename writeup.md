@@ -6,4 +6,4 @@ Guía metodológica vinculada a la sala de [TryHackMe](https://tryhackme.com/roo
 1. **Correo y cabeceras:** Comparar From vs Return-Path, rutas Received y enlaces defangueados (evidence/sample-phishing.eml).
 2. **Telemetría de host:** Correlacionar ejecución sospechosa y preparación de cifrado (detections/splunk-triage.spl).
 3. **Contención y alcance:** Aislar el host afectado, revocar sesiones y documentar IOCs sanitizados en 
-otas/iocs-and-containment.md.
+notas/iocs-and-containment.md.
