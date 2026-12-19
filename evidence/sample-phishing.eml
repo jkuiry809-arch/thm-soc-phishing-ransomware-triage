@@ -1,0 +1,9 @@
+﻿Return-Path: <alerts@billing-verify-example.invalid>
+From: "Soporte TI" <soporte@empresa-ejemplo.local>
+To: analista@empresa-ejemplo.local
+Subject: Urgente: Verificacion de credenciales pendiente
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Se detecto un cambio de sesion inusual. Revise el aviso en:
+hxxp://portal-ejemplo.invalid/login

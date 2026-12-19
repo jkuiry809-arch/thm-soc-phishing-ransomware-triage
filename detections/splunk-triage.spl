@@ -1,0 +1,5 @@
+﻿index=wineventlog OR index=sysmon
+| search EventCode IN (1, 3, 4688)
+| where match(CommandLine, "(?i)(encodedcommand|bypass|vssadmin|wbadmin|shadowcopy)")
+| stats count by host, User, ParentImage, Image, CommandLine
+| sort - count
